@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper Classic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="header">
+            <div class="difficulty-selector">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="expert">Expert</option>
+                </select>
+            </div>
+            
+            <div class="stats">
+                <div class="mine-counter">
+                    <span class="icon">🚩</span>
+                    <span id="mine-count">000</span>
+                </div>
+                
+                <button id="restart-btn" class="restart-btn">
+                    <span class="icon">😊</span>
+                </button>
+                
+                <div class="timer">
+                    <span class="icon">⏱️</span>
+                    <span id="timer">000</span>
+                </div>
+            </div>
+        </header>
+        
+        <main class="game-board-container">
+            <div id="game-board" class="game-board"></div>
+        </main>
+        
+        <div id="message-area" class="message-area"></div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
